@@ -115,7 +115,7 @@ Separate models for each stage, connected in sequence.
 
 ```
 Image → Preprocess → Detect → Recognize → Post-process → Output
-         (separate)   (separate)  (separate)   (separate)
+        (separate)  (separate) (separate)  (separate)
 ```
 
 | Pros | Cons |
