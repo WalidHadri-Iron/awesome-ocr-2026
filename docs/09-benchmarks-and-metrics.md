@@ -23,11 +23,10 @@ Where:
 
 **Example:**
 ```
-Ground truth: "The quick brown fox"
-OCR output:   "Teh quikc brown f0x"
-
-Errors: "Teh" (1 substitution), "quikc" (1 deletion of 'c', 1 insertion), "f0x" (1 substitution)
-CER = (3 + 1 + 1) / 19 = 26.3%
+Ground truth: "Hello world"
+OCR output:   "Helo vvorld!"
+- 1 substitution + 1 deletion + 2 insertions = 4 errors
+- CER = 4/11 = 36.4%
 ```
 
 **Interpretation:**
