@@ -21,14 +21,6 @@ Where:
   N = Total characters in ground truth
 ```
 
-**Example:**
-```
-Ground truth: "Hello world"
-OCR output:   "Helo vvorld!"
-- 1 substitution + 1 deletion + 2 insertions = 4 errors
-- CER = 4/11 = 36.4%
-```
-
 **Interpretation:**
 | CER | Quality Level |
 |-----|---------------|
