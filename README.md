@@ -4,6 +4,24 @@
 
 ---
 
+## Live Leaderboards
+
+Current model rankings — check these first to see what's state-of-the-art before choosing a model.
+
+| Benchmark | What it measures | Leaderboard |
+|---|---|---|
+| **OCRBench v2** | VLM OCR across 10 capabilities (text rec, scene, doc, tables, math) | [HF Space ↗](https://huggingface.co/spaces/ling99/OCRBench-v2-leaderboard) |
+| **OCRBench v1** | Original VLM OCR evaluation, widely cited | [HF Space ↗](https://huggingface.co/spaces/echo840/ocrbench-leaderboard) |
+| **olmOCR-Bench** | PDF parsing quality via 7k unit tests (tables, math, layout) | [HF Dataset + scores ↗](https://huggingface.co/datasets/allenai/olmOCR-bench) |
+| **OmniDocBench** | Diverse PDF parsing — 9 doc types, layout + formula + handwriting | [HF Dataset ↗](https://huggingface.co/datasets/opendatalab/OmniDocBench) |
+| **DocVQA** | Document visual question answering (ANLS metric) | [Papers with Code ↗](https://paperswithcode.com/sota/visual-question-answering-on-docvqa-test) |
+| **ICDAR 2015** | Scene text detection in natural images | [Papers with Code ↗](https://paperswithcode.com/sota/scene-text-detection-on-icdar-2015) |
+| **ICDAR 2013** | Focused (clean) scene text detection | [Papers with Code ↗](https://paperswithcode.com/sota/scene-text-detection-on-icdar-2013) |
+
+> In-depth analysis and local rankings: [benchmarks-and-evaluation/leaderboards/](benchmarks-and-evaluation/leaderboards/)
+
+---
+
 ## What is OCR Today?
 
 OCR (Optical Character Recognition) has gone through three distinct eras. Understanding which era a tool belongs to is the first step to choosing the right one.
@@ -67,7 +85,7 @@ flowchart TD
 
 | Constraint | Recommended path |
 |---|---|
-| **Privacy / on-prem required** | Open-source self-hosted: Surya, Tesseract, PaddleOCR, EasyOCR |
+| **Privacy / on-prem required** | Open-source self-hosted: Surya, Tesseract, PaddleOCR, EasyOCR, DocTR |
 | **Tight budget (< $0.001/page)** | Open-source models or batch cloud tiers |
 | **Highest possible accuracy** | VLM-based APIs (Mistral OCR, Nanonets, Claude, GPT-4o) |
 | **Low latency (< 500ms)** | Edge models or fast cloud APIs (Google Vision, Apple Vision) |
