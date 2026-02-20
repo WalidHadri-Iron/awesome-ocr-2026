@@ -8,7 +8,7 @@
 
 Current model rankings — check these first to see what's state-of-the-art before choosing a model.
 
-| Benchmark | What it measures | Leaderboard |
+| Benchmark | What it measures | Link |
 |---|---|---|
 | **OCRBench v2** | VLM OCR across 10 capabilities (text rec, scene, doc, tables, math) | [HF Space ↗](https://huggingface.co/spaces/ling99/OCRBench-v2-leaderboard) |
 | **OCRBench v1** | Original VLM OCR evaluation, widely cited | [HF Space ↗](https://huggingface.co/spaces/echo840/ocrbench-leaderboard) |
