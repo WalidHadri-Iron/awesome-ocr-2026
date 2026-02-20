@@ -14,11 +14,6 @@ Current model rankings — check these first to see what's state-of-the-art befo
 | **OCRBench v1** | Original VLM OCR evaluation, widely cited | [HF Space ↗](https://huggingface.co/spaces/echo840/ocrbench-leaderboard) |
 | **olmOCR-Bench** | PDF parsing quality via 7k unit tests (tables, math, layout) | [HF Dataset + scores ↗](https://huggingface.co/datasets/allenai/olmOCR-bench) |
 | **OmniDocBench** | Diverse PDF parsing — 9 doc types, layout + formula + handwriting | [HF Dataset ↗](https://huggingface.co/datasets/opendatalab/OmniDocBench) |
-| **DocVQA** | Document visual question answering (ANLS metric) | [Papers with Code ↗](https://paperswithcode.com/sota/visual-question-answering-on-docvqa-test) |
-| **ICDAR 2015** | Scene text detection in natural images | [Papers with Code ↗](https://paperswithcode.com/sota/scene-text-detection-on-icdar-2015) |
-| **ICDAR 2013** | Focused (clean) scene text detection | [Papers with Code ↗](https://paperswithcode.com/sota/scene-text-detection-on-icdar-2013) |
-
-> In-depth analysis and local rankings: [benchmarks-and-evaluation/leaderboards/](benchmarks-and-evaluation/leaderboards/)
 
 ---
 
