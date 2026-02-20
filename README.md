@@ -10,6 +10,8 @@ Current model rankings — check these first to see what's state-of-the-art befo
 
 | Benchmark | What it measures | Link |
 |---|---|---|
+| **OCR Arena** | Community arena — test and vote on VLMs & open-source models side-by-side on your own documents | [ocrarena.ai ↗](https://www.ocrarena.ai/leaderboard) |
+| **IDP Leaderboard** | Comprehensive IDP evaluation: KIE, VQA, OCR, classification, long docs, table extraction, confidence scoring (22+ models) | [idp-leaderboard.org ↗](https://idp-leaderboard.org/) |
 | **OCRBench v2** | VLM OCR across 10 capabilities (text rec, scene, doc, tables, math) | [HF Space ↗](https://huggingface.co/spaces/ling99/OCRBench-v2-leaderboard) |
 | **OCRBench v1** | Original VLM OCR evaluation, widely cited | [HF Space ↗](https://huggingface.co/spaces/echo840/ocrbench-leaderboard) |
 | **olmOCR-Bench** | PDF parsing quality via 7k unit tests (tables, math, layout) | [HF Dataset + scores ↗](https://huggingface.co/datasets/allenai/olmOCR-bench) |
