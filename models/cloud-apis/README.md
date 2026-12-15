@@ -20,6 +20,7 @@ Cloud OCR APIs provide managed document processing without infrastructure manage
 | [Apple Vision](apple-vision.md) | Apple | On-device | Privacy, offline, iOS/macOS | Free |
 | [Baidu OCR](baidu-ocr.md) | Baidu | Traditional OCR | Chinese documents | ~$0.50-2 |
 | [Nanonets](nanonets.md) | Nanonets | IDP Platform | Automated pipelines | $499/mo+ |
+| [Blue Wolf Labs (Tsuki, Hoshi)](https://bluewolflabs.ai) | Blue Wolf Labs | VLM (API + open weights) | Documents, scans and phone photos to Markdown, tables, JSON | $5 (Hoshi) / $15 (Tsuki) |
 
 ## Choosing a Cloud OCR API
 
